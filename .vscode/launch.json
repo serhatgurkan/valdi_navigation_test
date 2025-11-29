@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+        "name": "Valdi attach",
+        "type": "node",
+        "request": "attach",
+        "websocketAddress": "ws://localhost:13595",
+        "sourceMapPathOverrides": {
+            "/valdi_navigation_test/*": "${workspaceRoot}/modules/valdi_navigation_test/*"
+        },
+        "sourceMaps": true,
+        "restart": false,
+        "resolveSourceMapLocations": []
+    }
+  ]
+}

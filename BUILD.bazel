@@ -1,0 +1,19 @@
+load("@valdi//bzl/valdi:valdi_application.bzl", "valdi_application")
+load("@valdi//bzl/valdi:valdi_exported_library.bzl", "valdi_exported_library")
+
+valdi_application(
+    name = "valdi_navigation_test_app",
+    ios_bundle_id = "com.website.valdi_navigation_test",
+    ios_families = ["iphone"],
+    root_component_path = "App@valdi_navigation_test/src/App",
+    title = "valdi_navigation_test",
+    version = "1.0.0",
+    deps = ["//modules/valdi_navigation_test"],
+)
+
+valdi_exported_library(
+    name = "valdi_navigation_test_export",
+    ios_bundle_id = "com.website.valdi_navigation_test.lib",
+    ios_bundle_name = "ValdiNavigationTest",
+    deps = ["//modules/valdi_navigation_test"],
+)
